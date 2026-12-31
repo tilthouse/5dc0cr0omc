@@ -1,7 +1,5 @@
 {
   "s91373oh": {
-    "on": true,
-    "source_url": "https://example.com/test-not-an-announcement",
-    "announced_on": "2026-12-30"
+    "on": false
   }
 }
